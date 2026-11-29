@@ -4,11 +4,19 @@
 
 TapTapGo Delivery Rider is a 2D tap-timing delivery game built with Unity 6. The motorcycle moves automatically through winding routes, and the player taps or clicks to steer, jump hazards, and reach the delivery destination.
 
+**[▶ Play in your browser](https://rogercabaylo.web.app/project/taptapgodelivery.html)** — no install needed. Desktop: click. Mobile: tap. Audio starts on the first interaction.
+
 The project includes ten Unity gameplay levels and a static WebGL wrapper with a responsive game information page and browser-hosted play page.
 
 ## Play
 
-The WebGL build is generated locally into `site/Build` (see [Build From Unity](#build-from-unity)). Serve the [`site`](site) directory over HTTP or HTTPS, then open:
+**[▶ Play TapTapGo Delivery Rider in your browser](https://rogercabaylo.web.app/project/taptapgodelivery.html)**
+
+The live build is hosted on Firebase Hosting as part of my portfolio. This repository contains the Unity project source and the static wrapper; the WebGL build itself is generated locally and is not committed.
+
+### Run the site locally
+
+Build the project into `site/Build` (see [Build From Unity](#build-from-unity)), then serve the [`site`](site) directory over HTTP or HTTPS and open:
 
 - [`site/index.html`](site/index.html) for the game overview and controls
 - [`site/play.html`](site/play.html) to load the Unity WebGL build directly
@@ -151,7 +159,7 @@ Package configuration is in [`Packages/manifest.json`](Packages/manifest.json). 
 6. Build into the [`site/Build`](site/Build) directory, preserving the filenames expected by [`site/play.html`](site/play.html).
 7. Serve the `site` directory over HTTP or HTTPS.
 
-Current WebGL settings include the Default template, 64 MB initial memory, disabled threads, and data caching. Hosting compression should be configured by the server and should not be assumed from the Unity project settings alone.
+Current WebGL settings include the Default template, 64 MB initial memory, disabled threads, and data caching. The build uses Brotli with decompression fallback enabled, so it runs on static hosts that do not send `Content-Encoding` headers; enabling server-side compression still reduces the initial download.
 
 ## Browser Wrapper
 
@@ -186,7 +194,7 @@ Useful visual references:
 
 ![Delivery destination](site/assets/house.png)
 
-The full demo video is available at [`site/assets/demo-ttd.mp4`](site/assets/demo-ttd.mp4). GitHub README rendering is more reliable with a poster image or screenshot, so the title artwork above is used as the primary preview.
+The full demo video is available at [`site/StreamingAssets/demo-ttd.mp4`](site/StreamingAssets/demo-ttd.mp4). GitHub README rendering is more reliable with a poster image or screenshot, so the title artwork above is used as the primary preview.
 
 ## Known Limitations
 
@@ -196,10 +204,16 @@ The full demo video is available at [`site/assets/demo-ttd.mp4`](site/assets/dem
 - WebGL applications cannot reliably quit the browser; exit controls are hidden in WebGL builds.
 - Demo playback depends on browser-compatible MP4 support and correct HTTP hosting.
 - No automated gameplay test suite is included.
-- Hosting compression such as Brotli or Gzip must be configured by the deployment server.
+- The Brotli build uses decompression fallback, so no server headers are required; hosts that compress on the fly still cut transfer size.
 
 ## Credits and License
 
-Project identity: **Progcrammers**.
+Project identity: **Progcrammers** — a student team.
 
-No repository-level license file is currently included. Add a license before distributing the project outside its intended development context.
+- **Code** (C# gameplay scripts, WebGL bridge, site wrapper): MIT — see [LICENSE](LICENSE)
+- **Art, sprites, tilemaps, scenes, prefabs**: original work by the Progcrammers team; all rights reserved, not covered by MIT
+- **Sound effects and music**: royalty-free clips sourced online; not covered by MIT
+- **Fonts**: VT323 and Liberation Sans (SIL OFL 1.1); TextMesh Pro (Unity Companion License)
+- **Award artwork**: issued by PLV and Let's Roll: GameCon 2025
+
+See [CREDITS.md](CREDITS.md) for full provenance and reuse guidance.
