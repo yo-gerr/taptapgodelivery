@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TapTapGo Delivery Rider: a 2D tap-timing delivery game with 10 levels, built in Unity 6 and playable free in the browser via WebGL.">
+<meta property="og:title" content="TapTapGo Delivery Rider">
+<meta property="og:description" content="Tap to turn, jump the holes, deliver on time. 10 levels, free in the browser.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7b733">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>TapTapGo Delivery Rider - Home</title>
+<script>try{var t=localStorage.getItem("taptapgo:theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo-badge" href="index.html"><img src="assets/bike.png" alt="Delivery bike sprite">TAPTAPGO<span class="tag">10 LVLS</span></a>
+  <nav class="topnav" aria-label="Primary"><a class="nav-link active" href="index.html">HOME</a><a class="nav-link" href="play.html">PLAY</a><a class="nav-link" href="#how">HOW TO</a><a class="nav-link" href="#levels">LEVELS</a></nav>
+  <span class="save-chip">SAVE: BROWSER - INDEXEDDB</span>
+  <button class="btn small" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark theme">THEME: <span data-theme-label>DARK</span></button>
+</header>
+<div class="checker" aria-hidden="true"></div>
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="kicker">10 LEVELS - WEBGL - TAP-TIMING</span>
+      <div class="award-badge"><span aria-hidden="true">&#127942;</span> PEOPLE'S CHOICE VIDEO GAME AWARD — DAY 3 · LET'S ROLL: GAME CON 2025 · PLV</div>
+      <h1><span class="stroke">TAP.</span><br><span class="slab">TURN.</span><br><span class="amber-slab">DELIVER.</span></h1>
+      <p class="lede">A 2D tap-timing delivery game with 10 levels, built in Unity 6 and published for the browser via WebGL. Tap at arrows to turn, jump the holes, deliver on time.</p>
+      <div class="cta-row"><a class="btn primary" href="play.html">&#9654; PLAY NOW</a><button class="btn" type="button" data-open-demo>WATCH DEMO</button></div>
+      <p class="hint">Desktop: click. Mobile: tap. Audio starts on first interaction.</p>
+    </div>
+    <div class="bcard amber stage-card">
+      <span class="sticker s1">LEVEL 1-10</span><span class="sticker s2"><img src="assets/arrow-left.png" alt=""> TAP TO TURN</span>
+      <div class="roadbed"><img src="assets/road-h.png" alt="Horizontal road tile"><img src="assets/road-v.png" alt="Vertical road tile"><img src="assets/road-turn.png" alt="Turn road tile"><img src="assets/house.png" alt="Delivery house"></div>
+      <div class="bike-row"><img src="assets/bike.png" alt="Delivery rider motorcycle sprite"><div><strong>RIDER_01 - ON ROUTE</strong><br><span class="mono muted">SPRITE: MOTOR STRAIGHT.PNG</span></div></div>
+      <div class="hud-row"><span class="hud" id="hud-crashes">CRASHES 0</span></div>
+    </div>
+  </section>
+  <aside class="bcard award-strip" aria-label="Award: People's Choice Video Game Award">
+    <img src="assets/peoples-choice-award.png" alt="People's Choice Video Game Award certificate, Let's Roll Game Con 2025 PLV" loading="lazy" decoding="async">
+    <div><span class="tag">AWARD</span>
+      <h2>People's Choice Video Game Award</h2>
+      <p>Day 3 &mdash; Let's Roll: Game Con 2025 &middot; PLV. Voted by players on the show floor.</p>
+    </div>
+  </aside>
+  <div class="ticker" aria-hidden="true"><span>TAP TO TURN <b>-</b> JUMP THE HOLES <b>-</b> DELIVER ON TIME <b>-</b> 10 LEVELS <b>-</b> TAP TO TURN <b>-</b> JUMP THE HOLES <b>-</b> DELIVER ON TIME <b>-</b> 10 LEVELS <b>-</b></span></div>
+  <section id="how"><h2 class="section-title">HOW IT <span class="fill">WORKS</span></h2><p class="lede muted">Three rules. No tutorial walls. Learned in one run, mastered by level 10.</p><div class="grid-3">
+    <article class="bcard rule-card"><div class="art"><img src="assets/arrow-left.png" alt="Turn arrow" loading="lazy" decoding="async"><img src="assets/arrow-green-left.png" alt="Green turn arrow" loading="lazy" decoding="async"><img src="assets/arrow-straight.png" alt="Straight arrow" loading="lazy" decoding="async"></div><h3>1 - Tap to turn</h3><p>Tap or click at arrows and the rider turns. Too early or too late and the run ends.</p><span class="tag">INPUT: TAP / CLICK</span></article>
+    <article class="bcard rule-card"><div class="art"><img src="assets/hole.png" alt="Road hole" loading="lazy" decoding="async"><img src="assets/hole2.png" alt="Second road hole" loading="lazy" decoding="async"></div><h3>2 - Jump the holes</h3><p>Time jumps over manholes and desert gaps. Holes end runs faster than bad turns.</p><span class="tag">INPUT: TAP AT JUMP ZONE</span></article>
+    <article class="bcard rule-card"><div class="art"><img src="assets/warehouse.png" alt="Warehouse" loading="lazy" decoding="async"><img src="assets/house.png" alt="Delivery house" loading="lazy" decoding="async"></div><h3>3 - Deliver on time</h3><p>Finish the route to unlock the next level. Progress saves in the browser.</p><span class="tag">WIN: REACH THE HOUSE</span></article>
+  </div></section>
+  <section id="controls"><h2 class="section-title">CONTROLS <span class="fill">CABINET</span></h2><div class="grid-3">
+    <div class="bcard"><h3 class="mono">TAP ZONE - TRY IT</h3><p class="muted">Press the pad. It flashes amber like the in-game timing window.</p><div class="tap-zone" id="tap-pad" role="button" tabindex="0" aria-label="Practice tap pad">TAP!</div><div class="meter" aria-hidden="true"></div><p class="mono muted">TAP / CLICK - TURN + JUMP</p></div>
+    <div class="bcard"><h3 class="mono">KEYS + TOUCH</h3><p><strong>F</strong> or the fullscreen button - fullscreen.</p><p>Progress saves locally in this browser through Unity PlayerPrefs (IndexedDB). It is not synced to an account.</p><p class="mono muted">AUDIO UNLOCKS ON FIRST CANVAS TAP.</p></div>
+    <div class="bcard ink"><h3 class="mono">HOST NOTES</h3><p>If the game stays black: serve over HTTP, not file://, and enable Brotli/Gzip on the host.</p><p>Unity 6000.6 WebGL - single-canvas build - 960x600.</p></div>
+  </div></section>
+  <section id="levels"><h2 class="section-title">PICK A <span class="fill">LEVEL</span></h2><p class="lede muted">Clear a level to unlock the next. Progress saves in this browser.</p><div class="levels" id="level-grid">
+    <a class="lvl open" href="play.html">01</a>
+    <span class="lvl locked">02 &#128274;</span><span class="lvl locked">03 &#128274;</span><span class="lvl locked">04 &#128274;</span><span class="lvl locked">05 &#128274;</span><span class="lvl locked">06 &#128274;</span><span class="lvl locked">07 &#128274;</span><span class="lvl locked">08 &#128274;</span><span class="lvl locked">09 &#128274;</span><span class="lvl locked">10 &#128274;</span>
+  </div></section>
+  <details class="bcard tech"><summary>RESET LOCAL PROGRESS</summary><p>To start over, clear this site's stored data in your browser. Do not clear only the browser cache: Unity WebGL progress is stored with this site's browser data.</p><p><strong>Chrome / Edge:</strong> open the site, select the lock or site-settings icon beside the address bar, open <strong>Site settings</strong>, choose <strong>Clear data</strong>, then reload the game.</p><p class="mono muted">RESET RESULT: LEVEL 1 UNLOCKED - LATER LEVELS LOCKED - LAST LEVEL CLEARED.</p></details>
+  <details class="bcard tech"><summary>ABOUT + TECH (FOR HOSTS)</summary><p>Unity 6000.6.0f1 WebGL build. Scenes: LoadingScreen, HomeScreen, SelectLevel, DemoVideo, Level 1-10, TryAgain, WinInterface.</p><p class="mono muted">HOST: SERVE OVER HTTP - ENABLE BROTLI/GZIP - SINGLE 960X600 CANVAS.</p></details>
+</main>
+<div class="hazard" aria-hidden="true"></div><footer class="footer"><span>CONTROLS</span><span>10 LEVELS - WEBGL</span><span>CREDITS: PROGCRAMMERS</span><span>UNITY 6000.6.0f1 - <span data-year>2026</span></span></footer>
+<dialog class="brutal" id="demo-dialog" aria-labelledby="demo-title"><div class="dialog-head"><span id="demo-title">DEMO - TAPTAPGO</span><button class="btn small" type="button" data-close-demo style="margin-left:auto">CLOSE</button></div><div class="dialog-body"><video controls preload="metadata" poster="assets/levelbg.jpg"><source src="StreamingAssets/demo-ttd.mp4" type="video/mp4">Demo video unavailable.</video></div></dialog>
+<script src="site.js"></script>
+<script>
+// Live progress mirror written by play.html (localStorage taptapgo:progress).
+// First visit (no mirror) renders exactly the static design above.
+(function () {
+  var mirror = {};
+  try { mirror = JSON.parse(localStorage.getItem("taptapgo:progress")) || {}; } catch (e) {}
+  var unlocked = Math.min(10, Math.max(1, mirror.unlockedMax || 1));
+  var total = mirror.crashesTotal || 0;
+  var hud = document.getElementById("hud-crashes");
+  if (hud) hud.textContent = "CRASHES " + total;
+  var grid = document.getElementById("level-grid");
+  if (!grid) return;
+  var html = "";
+  for (var n = 1; n <= 10; n++) {
+    var label = ("0" + n).slice(-2);
+    if (n <= unlocked) html += '<a class="lvl open" href="play.html">' + label + "</a>";
+    else html += '<span class="lvl locked">' + label + " &#128274;</span>";
+  }
+  grid.innerHTML = html;
+})();
+</script>
+</body>
+</html>

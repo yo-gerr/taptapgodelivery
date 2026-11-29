@@ -1,0 +1,25 @@
+# Keep Unity YAML and web sources on LF everywhere; mark binaries explicit.
+* text=auto
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+*.cs text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.cginc text eol=lf
+*.shader text eol=lf
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.aseprite binary
+*.ttf binary
+*.otf binary
+*.wasm binary
+*.unityweb binary
+*.data binary

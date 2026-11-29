@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Left
+  - Right
+  - Up
+  - Down
+  - Jump
+  - GameOver
+  - Finish
+  - Background
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2430329069
+    locked: 0
+  - name: Road
+    uniqueID: 1163490313
+    locked: 0
+  - name: Border
+    uniqueID: 3794984281
+    locked: 0
+  - name: Direction
+    uniqueID: 1298296019
+    locked: 0
+  - name: Player
+    uniqueID: 2044094809
+    locked: 0
