@@ -4,6 +4,11 @@ TapTapGo Delivery Rider is a student project by **Progcrammers**.
 This repository mixes original work with third-party assets, so different parts
 carry different terms.
 
+**The root [LICENSE](LICENSE) file is the standard MIT text and covers the
+source code described below only.** It is deliberately kept unmodified so
+GitHub can detect it; the art, audio, and font carve-outs in this file take
+precedence for those assets.
+
 ## Source code — MIT
 
 C# gameplay scripts (`Assets/Script`), the WebGL bridge (`Assets/Plugins/WebGL`),

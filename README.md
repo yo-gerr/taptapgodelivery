@@ -210,6 +210,8 @@ The full demo video is available at [`site/StreamingAssets/demo-ttd.mp4`](site/S
 
 Project identity: **Progcrammers** — a student team.
 
+The root [`LICENSE`](LICENSE) is the standard MIT text and applies to the source code only. Everything else is described below and in [`CREDITS.md`](CREDITS.md), which takes precedence for those assets.
+
 - **Code** (C# gameplay scripts, WebGL bridge, site wrapper): MIT — see [LICENSE](LICENSE)
 - **Art, sprites, tilemaps, scenes, prefabs**: original work by the Progcrammers team; all rights reserved, not covered by MIT
 - **Sound effects and music**: royalty-free clips sourced online; not covered by MIT
