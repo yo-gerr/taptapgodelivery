@@ -2,13 +2,6 @@ MIT License
 
 Copyright (c) 2026 Progcrammers
 
-This license applies to the source code in this repository only: the C# scripts
-under Assets/Script, the WebGL bridge in Assets/Plugins, and the static site
-wrapper in site/ (HTML, CSS, and JavaScript).
-
-It does not apply to game art, sprites, tilemaps, scenes, prefabs, audio, fonts,
-or third-party packages. See CREDITS.md for their terms.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -26,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Scope note: this license applies to the source code in this repository only -
+the C# scripts under Assets/Script, the WebGL bridge in Assets/Plugins, and the
+static site wrapper in site/ (HTML, CSS, and JavaScript). It does not apply to
+game art, sprites, tilemaps, scenes, prefabs, audio, fonts, or third-party
+packages. See CREDITS.md for their terms.
